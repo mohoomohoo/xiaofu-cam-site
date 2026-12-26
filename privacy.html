@@ -14,56 +14,68 @@
     <a href="support.html">技术支持 / Support</a>
   </nav>
   <main>
-    <p class="meta">适用版本：小福相机（xiaofu(cam)）0.2.0 及以上 · 生效日期：2026-12-02</p>
+    <p class="meta">适用版本：小福相机（xiaofu(cam)）0.4.0 及以上 · 更新与生效日期：2026-12-27</p>
 
     <section id="zh">
       <h1>小福相机隐私政策</h1>
-      <p><strong>全程本机处理，无需账号，不联网上传，不追踪您的数据。</strong>打开小福相机即可直接取景与拍摄。相机预览、成片保存、逗宠声音播放、自定义录音与音频导入，以及可选的 11 色照片相框合成，全部在您的 iPhone 本机离线完成，开发者不会收集、上传或接触您的任何个人内容。</p>
+      <p><strong>核心拍摄与识别 100% 本机处理，无需账号，无广告，零定位权限，不追踪您的数据。</strong>打开小福相机即可直接使用 15 台动物胶片相机、逗宠发声、离线认娃与智能抠图、手绘月历、装裱画廊、多宠「我们家」、「毛孩地球」与桌面小组件。您的所有照片、视频、贴纸、录音与日记仅保存在您的 iPhone 本机，开发者不会上传、查看或接触您的个人内容。</p>
 
-      <h3>一、相机与系统相册</h3>
-      <p>相机权限仅用于实时取景、拍照与录像。冷启动不会提前弹窗索要相册权限；仅在您首次保存成片或打开应用内相册时，才会按需请求系统「照片」读写权限。</p>
-      <p>拍摄的照片（含静音实况、4:3 / 1:1 构图及可选的照片相框成片）与视频会直接保存至您的 iPhone 系统「照片」，并归集到本机自定义相簿「小福相机」（兼容读取历史「meowoof」相簿）。应用内相册仅读取本相机专属相簿与本机记录的成片标识，<strong>不会扫描您的系统全量无关照片</strong>。若开启了 iCloud 照片，同步完全遵循您的系统设置。</p>
-      <p>若因权限受限或磁盘空间不足导致某次成片暂时无法写入系统相册，小福相机会将其暂存于本机应用临时空间，并在权限恢复后自动补存去重；补存成功后会立即清理临时文件。</p>
+      <h3>一、相机、麦克风与系统相册</h3>
+      <p><strong>相机权限</strong>：仅在您取景、拍照或录像时按需请求，用于实时拍摄与本机成片。</p>
+      <p><strong>麦克风权限</strong>：内置逗宠音效全部为本地打包素材，普通拍照不调用麦克风；仅在您录制视频或录制自定义逗宠声音（最多 10 段）时按需请求，录音仅保存于您的 iPhone 本机沙盒，可随时删除。</p>
+      <p><strong>照片权限</strong>：仅在您保存成片、查看应用内作品、为「我们家」自选主角照或主动按日从相册补录宠物照片时按需请求。我们绝不将您的照片上传至任何服务器。</p>
 
-      <h3>二、麦克风、自定义声音与本地偏好</h3>
-      <p>小福相机内置的 48 条逗宠音效全部为本地打包的 CC0 1.0 真实素材；拍照模式下默认不调用麦克风。</p>
-      <p>仅在您切换至录像模式或在「声音管理」中现场录制自定义声音时，App 才会按需请求麦克风权限。您录制的声音、通过系统文件选择器主动导入的本地音频、以及为自定义声音选择的名称与图标，全部仅保存在您的 iPhone 本机应用沙盒内，可随时在「声音管理」中逐条修改或删除。</p>
-      <p>您对声源偏好、音效音量、构图画幅（4:3 / 1:1）、九宫格、照片相框颜色及自定义英文相框前缀的设置，仅保存于本机 <code>UserDefaults</code>，绝不上传至任何服务器。</p>
+      <h3>二、100% 本机离线 AI、多宠「我们家」、「毛孩地球」与桌面小组件</h3>
+      <p>宠物识别与智能贴纸抠图全部基于 Apple 系统原生 Vision / CoreML 框架在您的设备本地离线运行。</p>
+      <p>「毛孩地球」仅用于本地记录您日常偶遇的小动物照片与日记，<strong>不请求任何 GPS 或位置权限</strong>，不采集您的地理位置信息。</p>
+      <p>本应用使用本机 App Group（<code>group.com.meowoof.camera</code>）仅用于在主 App 与桌面小组件扩展（<code>XiaofuWidgets</code>）之间共享本机展示快照，不涉及任何云端同步。</p>
 
-      <h3>三、可选自愿赞赏（Apple 应用内购买）</h3>
-      <p>小福相机的核心拍摄、音效与相框功能永久免费。设置页中提供的可选自愿「支持与打赏」通过 Apple 原生 StoreKit 2 应用内购买处理；所有支付授权、收据与账单信息均由 Apple 独立处理，开发者不会收集、接收或存储您的任何支付方式或财务信息。</p>
+      <h3>三、可选的匿名「宣纸便签」意见反馈（唯一外部联网功能）</h3>
+      <p>0.4.0 版本在「设置 → 反馈与建议」中提供纯可选的匿名意见反馈表单。仅当您主动填写并点击「发送」时，应用才会通过加密 HTTPS 请求向开发者反馈接收接口提交以下最小必要信息：</p>
+      <ul>
+        <li>您选择的反馈分类与主动输入的反馈正文；</li>
+        <li>您自愿填写的可选联系方式（完全可留空）；</li>
+        <li>用于排查问题的 App 版本号、基础设备型号与 iOS 系统版本。</li>
+      </ul>
+      <p>该反馈不包含您的任何照片、视频、贴纸、日记内容、账号 ID 或广告追踪标识符，仅用于改进产品与回复您主动留下的问题，绝不用于广告、营销或跨应用追踪，也不会出售或共享给无关第三方。</p>
 
-      <h3>四、不追踪与无第三方统计</h3>
-      <p>小福相机不接入任何第三方广告、埋点统计或跨应用追踪 SDK，不收集设备广告标识符（IDFA），也不会将任何数据共享给第三方。</p>
+      <h3>四、零追踪、无第三方 SDK 与免费声明</h3>
+      <p>小福相机 0.4.0 为免费应用，不包含广告、不包含应用内购买，也不接入任何第三方统计、广告或跨应用追踪 SDK，不收集 IDFA。</p>
 
-      <h3>五、权限管理与联系反馈</h3>
-      <p>您可以随时在 iPhone 的「设置 → 小福相机」中查看或调整相机、麦克风与照片权限，或在卸载 App 时一并清除本机沙盒内的自定义录音与偏好设置。</p>
-      <p>如对本隐私政策或数据处理有任何疑问、建议或合作交流，请通过微信 <code>KUNACO</code> 或访问<a href="support.html#zh">技术支持页</a>联系开发者（微信仅用于产品反馈、技术支持与交流讨论）。</p>
+      <h3>五、数据管理与联系方式</h3>
+      <p>您可随时在 iPhone「设置 → 小福相机」中管理相机、麦克风与照片权限；您在本机创建的多宠档案、偶遇日记、自录声音与偏好设置均存储在设备本地，卸载应用即可一并清除。</p>
+      <p>如对本隐私政策或数据处理有任何疑问，欢迎在应用内「设置 → 反馈与建议」留言，或通过微信 <code>KUNACO</code> 及<a href="support.html#zh">技术支持页</a>联系开发者。</p>
     </section>
 
     <section id="en" lang="en">
       <h2>xiaofu(cam) Privacy Policy</h2>
-      <p><strong>On-device only. No accounts. No tracking. No cloud uploads.</strong> You can open xiaofu(cam) and start shooting immediately without signing in. Live viewfinder preview, photo and video capture, pet-cue sound playback, custom sound recording/importing, and optional 11-color photo frame rendering all happen locally on your iPhone. The developer never collects, receives, or uploads your photos, videos, or recordings.</p>
+      <p><strong>100% on-device camera &amp; AI. No account. No ads. Zero location permissions. Zero tracking.</strong> You can open xiaofu(cam) and immediately use all 15 animal film cameras, pet-attention sounds, on-device pet recognition and sticker cutouts, hand-drawn calendar, framed gallery, multi-pet "Our Home", "Pet Earth", and Home Screen widgets. Your photos, videos, stickers, voice recordings, and diary entries remain strictly on your iPhone.</p>
 
-      <h3>1. Camera &amp; Photos Library</h3>
-      <p>Camera access is used solely for live framing, photo capture, and video recording. Photos access is not requested on cold launch—it is requested on demand only when you first save a shot or open the in-app gallery.</p>
-      <p>Captured photos (including silent Live Photos, 4:3 / 1:1 framing, and optional photo frames) and videos are saved directly to your iPhone Photos library and grouped in a local album named "小福相机" (while remaining compatible with legacy "meowoof" album items). The in-app gallery reads only your camera-created items and <strong>never scans unrelated photos across your library</strong>. If you enable iCloud Photos, syncing follows your iOS system settings.</p>
-      <p>If a shot cannot be written to Photos immediately due to permissions or storage limits, xiaofu(cam) temporarily holds it in local app storage and automatically retries once access is restored, deleting the temporary file immediately after a successful save.</p>
+      <h3>1. Camera, Microphone &amp; Photos Library</h3>
+      <p><strong>Camera</strong>: Requested on demand solely for live viewfinder preview, photo capture, and video recording.</p>
+      <p><strong>Microphone</strong>: Built-in pet sounds are bundled locally and standard photo capture never activates the microphone. Microphone access is requested on demand only when recording video or recording up to 10 custom pet-cue clips, which stay strictly in your on-device sandbox and can be deleted anytime.</p>
+      <p><strong>Photos</strong>: Requested on demand only when saving captures, choosing a custom hero portrait for "Our Home", or manually backfilling pet photos from your library for chosen dates. Your photos are never uploaded to any server.</p>
 
-      <h3>2. Microphone, Custom Sounds &amp; Preferences</h3>
-      <p>All 48 built-in pet-cue sounds are bundled locally (CC0 1.0 real recordings). Standard photo capture does not activate the microphone.</p>
-      <p>Microphone access is requested on demand only when recording video or recording a custom pet sound. Your recorded audio, audio files you explicitly choose to import via the iOS file picker, and their custom names and icons remain strictly on your device and can be renamed or deleted individually at any time.</p>
-      <p>Your preferences (selected sound, sound volume, 4:3 / 1:1 aspect ratio, grid, photo frame color, and custom English frame stamp) are stored locally in on-device <code>UserDefaults</code> only.</p>
+      <h3>2. On-Device AI, "Pet Earth" &amp; Home Screen Widgets</h3>
+      <p>Pet recognition and smart sticker cutouts run 100% on-device using Apple's Vision and CoreML frameworks.</p>
+      <p>"Pet Earth" is a local journal for everyday animal encounters. The app requests <strong>zero location permissions</strong> and never collects GPS or location data.</p>
+      <p>The local App Group (<code>group.com.meowoof.camera</code>) is used solely to share on-device snapshots between the main app and the Home Screen widget extension (<code>XiaofuWidgets</code>), with no cloud sync.</p>
 
-      <h3>3. Optional Voluntary Tip Jar (Apple In-App Purchase)</h3>
-      <p>Core camera, sound, and photo frame features are free forever. Optional voluntary tips in Settings are processed exclusively through Apple's native StoreKit 2 In-App Purchase system. Payment processing and billing are handled solely by Apple; the developer does not collect or store any payment or financial information.</p>
+      <h3>3. Optional Anonymous In-App Feedback (Single Outbound Network Feature)</h3>
+      <p>Version 0.4.0 includes an optional, user-initiated anonymous feedback form ("Rice-Paper Note") in Settings -&gt; Feedback. Only when you explicitly choose to tap Send does the app transmit the following minimal data via HTTPS to our developer feedback endpoint:</p>
+      <ul>
+        <li>The feedback category you selected and the message text you typed;</li>
+        <li>An optional contact detail if you choose to provide one (may be left blank);</li>
+        <li>Basic diagnostic context: app version, device model, and iOS version.</li>
+      </ul>
+      <p>No photos, videos, stickers, diary entries, account IDs, or tracking identifiers are ever transmitted. Submitted feedback is used strictly to troubleshoot issues and improve the app—never for advertising, marketing, or cross-app tracking, and never linked to your identity.</p>
 
-      <h3>4. Zero Tracking &amp; No Third-Party Analytics</h3>
-      <p>xiaofu(cam) contains no third-party advertising, analytics, or cross-app tracking SDKs and never shares user data with third parties.</p>
+      <h3>4. Zero Tracking &amp; No Third-Party SDKs</h3>
+      <p>xiaofu(cam) 0.4.0 is free with no ads, no in-app purchases, and no third-party analytics, advertising, or tracking SDKs.</p>
 
       <h3>5. Managing Permissions &amp; Contact</h3>
-      <p>You can review or change Camera, Microphone, and Photos permissions anytime in iPhone Settings. Uninstalling the app removes all locally stored custom recordings and preferences.</p>
-      <p>For privacy questions, support, or general product feedback, contact the developer on WeChat at <code>KUNACO</code> (strictly for product feedback and support) or visit <a href="support.html#en">xiaofu(cam) Support</a>.</p>
+      <p>You can manage Camera, Microphone, and Photos permissions anytime in iPhone Settings. Uninstalling the app removes all locally stored pet profiles, diaries, custom audio clips, and preferences.</p>
+      <p>For privacy questions or support, use Settings -&gt; Feedback inside the app, contact the developer on WeChat at <code>KUNACO</code>, or visit <a href="support.html#en">xiaofu(cam) Support</a>.</p>
     </section>
   </main>
 </body>
